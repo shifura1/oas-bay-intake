@@ -1,32 +1,26 @@
 # OAS Bay Job Card Intake
-Ankunda Shifura
 
-## Project
+OAS Bay helps an auto service team register vehicles and manage service jobs.
+Technicians can fill in a job card, choose services, and issue parts. Managers
+can check parts stock and view job reports.
 
-OAS Bay Job Card Intake is a Vue 3 application for registering
-vehicles, selecting services, issuing parts and calculating the
-job total.
+## Getting started
 
-## Vue Concepts Demonstrated
+You need Node.js installed on your computer.
 
-- Vue 3 with Vite
-- reactive()
-- v-model
-- v-for with :key
-- v-if / v-else
-- Props
-- Emits
-- onMounted()
-- Computed properties
-- Scoped CSS
-- Read-only labour charge
-- Live running total
-
-## Screenshot
-
-![OAS Bay Job Card Intake](./screenshots/oas-bay-intake.png)
-
-## How to Run
-
+bash
 npm install
 npm run dev
+
+Open the local address shown in the terminal, usually `http://localhost:5173`.
+
+## Main pages
+
+- **Intake**: register a vehicle and build its job card.
+- **Bays**: view jobs assigned to service bays.
+- **Parts**: check current parts and stock levels. This page is available to managers.
+- **Reports**: view revenue, labour, serviced cars, and low-stock figures. This page is available to managers.
+
+## Built with
+
+Vue 3, Vite, Vue Router, and Pinia.
